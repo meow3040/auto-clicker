@@ -1,0 +1,9 @@
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto clicker.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\auto clicker\auto clicker\bin\Debug\auto clicker.exe.config
+C:\Users\user\source\repos\auto clicker\auto clicker\bin\Debug\auto clicker.exe
+C:\Users\user\source\repos\auto clicker\auto clicker\bin\Debug\auto clicker.pdb
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto_clicker.Properties.Resources.resources
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto clicker.csproj.GenerateResource.cache
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto clicker.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto clicker.exe
+C:\Users\user\source\repos\auto clicker\auto clicker\obj\Debug\auto clicker.pdb
